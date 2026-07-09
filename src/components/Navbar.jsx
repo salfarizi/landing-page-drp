@@ -36,7 +36,9 @@ export default function Navbar() {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.1, ease: [0.25, 0.1, 0.25, 1] }}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled || mobileOpen ? "bg-white/80 shadow-sm backdrop-blur-2xl" : "bg-transparent"
+        scrolled || mobileOpen
+          ? "bg-white/80 shadow-sm backdrop-blur-2xl"
+          : "bg-transparent"
       }`}
     >
       <Container>
